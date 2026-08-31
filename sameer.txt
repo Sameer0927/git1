@@ -1,2 +1,3 @@
 Learning Git and GitHub
 learnt basic GitHub workflow
+practiced git add . & git push somehow
